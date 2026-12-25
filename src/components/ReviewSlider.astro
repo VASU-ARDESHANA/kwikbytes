@@ -36,6 +36,7 @@ const allReviews = await getCollection("reviews");
 
 	document.addEventListener("astro:page-load", () => {
 		const swiper = document.querySelector(".swiper") as HTMLElement;
+		if (!swiper) return;
 		new Swiper(swiper, {
 			modules: [Pagination, Autoplay],
 			loop: true,

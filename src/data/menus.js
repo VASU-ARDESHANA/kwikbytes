@@ -6,7 +6,7 @@ export const menuMain = [
     },
     {
         name: "Menu",
-        url: "/menu",
+        url: "/menu/",
         highlighted: false,
     },
     // {
@@ -16,17 +16,17 @@ export const menuMain = [
     // },
     {
         name: "Gallery",
-        url: "/gallery",
+        url: "/gallery/",
         highlighted: false,
     },
     {
         name: "Catering & Party Orders",
-        url: "/catering",
+        url: "/catering/",
         highlighted: false,
     },
     {
         name: "Contact",
-        url: "/contact",
+        url: "/contact/",
         highlighted: true,
     }
 ];

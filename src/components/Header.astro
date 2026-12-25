@@ -8,6 +8,7 @@ const rmTrailingSlash = (path: string): string => {
 };
 
 const pathname = rmTrailingSlash(Astro.url.pathname);
+const isActive = (url: string) => pathname === rmTrailingSlash(url);
 ---
 
 <header x-data="{ open: false }" @keydown.window.escape="open = false" class="sticky top-0 z-50 w-full">
@@ -51,7 +52,7 @@ const pathname = rmTrailingSlash(Astro.url.pathname);
 					menuMain.map((item) => (
 						<a
 							href={item.url}
-							class={`transition text-base/6 font-semibold hover:text-brand-green ${item.highlighted ? "menu-item-highlighted" : ""} ${pathname === item.url ? "menu-item-active" : ""}`}
+							class={`transition text-base/6 font-semibold hover:text-brand-green ${item.highlighted ? "menu-item-highlighted" : ""} ${isActive(item.url) ? "menu-item-active" : ""}`}
 						>
 							{item.name}
 						</a>
@@ -116,7 +117,7 @@ const pathname = rmTrailingSlash(Astro.url.pathname);
 									<a
 										@click="open = false"
 										href={item.url}
-										class={`block py-2 text-center font-semibold text-3xl ${item.highlighted ? "menu-item-highlighted w-max mx-auto !px-8 !py-2" : ""} ${pathname === item.url ? "menu-item-active" : ""}`}
+										class={`block py-2 text-center font-semibold text-3xl ${item.highlighted ? "menu-item-highlighted w-max mx-auto !px-8 !py-2" : ""} ${isActive(item.url) ? "menu-item-active" : ""}`}
 									>
 										{item.name}
 									</a>

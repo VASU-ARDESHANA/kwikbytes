@@ -115,7 +115,7 @@
 
 html,
 body {
-	@apply h-full antialiased;
+	@apply antialiased;
 	scrollbar-width: none; /* Firefox */
 	-ms-overflow-style: none; /* IE and Edge */
 }
@@ -125,7 +125,7 @@ body {
 }
 
 body {
-	@apply h-full font-inter text-gray-700;
+	@apply min-h-screen font-inter text-gray-700;
 }
 
 h1,

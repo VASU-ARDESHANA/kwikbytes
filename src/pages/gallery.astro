@@ -1,4 +1,5 @@
 ---
+import PageHero from "~/components/PageHero.astro";
 import Layout from "~/layouts/Layout.astro";
 import Section from "~/components/Section.astro";
 import Heading from "~/components/Heading.astro";
@@ -15,19 +16,9 @@ const getImageSrc = (image?: string | { src?: string }) =>
 	pageTitle="Gallery"
 	description="Explore our gallery to see the ambiance of our restaurant and the delicious dishes we offer."
 >
-	<Section class:list={"[&>.container]:pb-0"}>
-		<Heading>
-			<h1 slot="heading-title" class="font-black text-brand-green h2">
-				Gallery
-			</h1>
-			<p slot="heading-content">
-				Get a feel of our restaurant and food through our gallery. We
-				promise a memorable culinary experience.
-			</p>
-		</Heading>
-	</Section>
+	<PageHero title="Gallery" text="A look at our food. Tap any photo to see it larger." />
 	<!-- Stunning Masonry Gallery -->
-	<div class="max-w-7xl mx-auto px-4 columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4 pb-16 lg:pb-32">
+	<div class="max-w-7xl mx-auto px-4 columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4 pt-10 pb-16 lg:pb-32">
 		{
 			gallery.map((item, index) => (
 				<div class="break-inside-avoid relative overflow-hidden rounded-2xl shadow-sm hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-1 group bg-gray-100">

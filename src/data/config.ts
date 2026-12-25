@@ -23,11 +23,11 @@ export const sumitBhaiNumber = {
 };
 
 export const address = {
-	street: "1234 Space Street",
-	city: "Galaxy City",
-	zip: "12345",
-	state: "Milky Way",
-	country: "Space",
+	street: "Shop No 6, Mudra Complex, Balaji Hospital Lane, Beside Siddheshwar Dining Hall, Atma Shraddha Society, Subhanpura",
+	city: "Vadodara",
+	zip: "390023",
+	state: "Gujarat",
+	country: "India",
 };
 
 export const socialMedia = {

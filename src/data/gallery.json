@@ -2,43 +2,43 @@
 	{
 		"id": 1,
 		"title": "aloo-paratha",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/Aloo-Paratha.jpg",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Aloo-Paratha.jpg",
 		"alt": "aloo paratha"
 	},
 	{
 		"id": 2,
 		"title": "fries",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/Fries.webp",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Fries.webp",
 		"alt": "fries"
 	},
 	{
 		"id": 3,
 		"title": "kaju-gathiya-shaak",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/Kaju-gathiya-shaak.jpg",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Kaju-gathiya-shaak.jpg",
 		"alt": "kaju gathiya shaak"
 	},
 	{
 		"id": 4,
 		"title": "maggie",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/Maggie.png",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Maggie.png",
 		"alt": "maggie"
 	},
 	{
 		"id": 5,
 		"title": "milkshake",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/milkshake.webp",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/milkshake.webp",
 		"alt": "milkshake"
 	},
 	{
 		"id": 7,
 		"title": "tea-coffee",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/tea-coffe.avif",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/tea-coffe.avif",
 		"alt": "tea coffee"
 	},
 	{
 		"id": 6,
 		"title": "sandwich",
-		"image": "https://pub-f81aafbf27c44ec48c83c324ebe91ea1.r2.dev/sandwich.avif",
+		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/sandwich.avif",
 		"alt": "sandwich"
 	}
 ]

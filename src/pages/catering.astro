@@ -1,15 +1,10 @@
 ---
+import PageHero from "~/components/PageHero.astro";
 import Layout from "~/layouts/Layout.astro";
 import Section from "~/components/Section.astro";
-import Hero from "~/components/Hero.astro";
-import Article from "~/components/Article.astro";
-import Badge from "~/components/Badge.astro";
 import ButtonCallUs from "~/components/ButtonCallUs.astro";
 import ButtonCallSumitBhai from "~/components/ButtonCallSumitBhai.astro";
 import { phone, sumitBhaiNumber } from "~/data/config";
-import Brahmani from "~/assets/brahmani.png";
-import Brahmani_black from "~/assets/brahmani_black.png";
-import { Picture, Image } from "astro:assets";
 ---
 
 <Layout
@@ -17,44 +12,12 @@ import { Picture, Image } from "astro:assets";
     pageTitle="Catering"
     description="Catering and party orders by KwikBytes – perfect for events, celebrations, and corporate gatherings."
 >
-	<Section class:list={"bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-orange-50 via-white to-white relative z-10"}>
-		<Hero>
-			<div slot="hero-content-right" class="relative">
-				<div class="absolute inset-0 bg-brand-orange/10 rounded-[3rem] blur-2xl -z-10 transform scale-90 animate-pulse"></div>
-				<Picture
-					class:list={"mx-auto drop-shadow-2xl animate-float"}
-					src={Brahmani_black}
-					height={500}
-					formats={["avif", "webp"]}
-					alt="Brahmani Catering Logo"
-					loading={"eager"}
-					fetchpriority={"high"}
-				/>
-			</div>
-			<div slot="hero-content-left" class="prose max-w-none relative z-10">
-				<Badge title="A venture of Brahmani Catering" color="orange" />
-				<h1 class="font-black text-5xl lg:text-7xl leading-tight tracking-tight mt-4 mb-6">
-					Catering & <br/>
-					<span class="text-brand-orange">Party Orders</span>
-				</h1>
-
-				<p class="text-lg text-gray-600 font-medium leading-relaxed max-w-lg mb-8">
-					Planning a party, event, or office gathering? KwikBytes
-					brings flavor to your celebration with customizable catering
-					and bulk orders. From quick bites to full meals, we serve
-					food that keeps people coming back for seconds.
-				</p>
-
-				<div class="flex flex-wrap gap-4">
-					<ButtonCallSumitBhai
-						number="9998799971"
-						label="Call Sumit"
-					/>
-					<ButtonCallUs number="7383023407" label="Call Ankit" />
-				</div>
-			</div>
-		</Hero>
-	</Section>
+	<PageHero eyebrow="A venture of Brahmani Catering" title="Catering & Party Orders" text="Parties, events and office gatherings, from quick bites to full meals.">
+		<div class="mt-8 flex flex-wrap justify-center gap-4 text-left">
+			<ButtonCallSumitBhai />
+			<ButtonCallUs />
+		</div>
+	</PageHero>
 
     <!-- Catering Details -->
 	<Section class:list={"bg-white border-t border-gray-100"}>

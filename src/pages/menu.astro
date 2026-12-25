@@ -1,20 +1,23 @@
 ---
+import PageHero from "~/components/PageHero.astro";
 import Layout from "~/layouts/Layout.astro";
-import Section from "~/components/Section.astro";
-import Heading from "~/components/Heading.astro";
 import MenuList from "~/components/Menu.astro";
 ---
 
-<Layout title="Our menu" pageTitle="Menu" description="Welcome to our restaurant!">
-	<Section>
-		<div class="text-center max-w-3xl mx-auto mb-16 mt-8">
-			<h1 class="font-black text-brand-green text-5xl lg:text-7xl tracking-tight mb-6">Culinary <span class="text-brand-orange">Delights</span></h1>
-			<p class="text-xl text-gray-500 font-medium">
-				Explore our carefully curated menu featuring beloved classics and signature creations prepared fresh daily.
-			</p>
-			<div class="h-1 w-20 bg-brand-orange mx-auto mt-8 rounded-full"></div>
-		</div>
+<Layout
+	pageTitle="Menu"
+	description="Menu and prices at Kwik Bytes Cafe, Subhanpura, Vadodara: tea, shakes, lassi, fries, sandwiches, Maggi, thepla, parathas and sabji."
+>
+	<PageHero title="What are you craving?" text="Freshly prepared every day in Subhanpura, Vadodara.">
+		<label for="menu-search" class="sr-only">Search the menu</label>
+			<input
+				id="menu-search"
+				type="search"
+				placeholder="Search: maggi, lassi…"
+				autocomplete="off"
+				class="mt-8 max-w-lg !rounded-full !border-0 bg-white !px-6 text-gray-800 shadow-xl focus:!ring-brand-orange"
+			/>
+	</PageHero>
 
-		<MenuList />
-	</Section>
+	<MenuList />
 </Layout>
