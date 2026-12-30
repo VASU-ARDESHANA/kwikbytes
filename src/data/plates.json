@@ -10,263 +10,134 @@
 			{
 				"name": "Masala Tea (Half cup)",
 				"description": "",
-				"price": 10
+				"price": 15
 			},
 			{
 				"name": "Masala Tea (Full cup)",
 				"description": "",
-				"price": 15
+				"price": 20
 			},
 			{
 				"name": "Hot Coffee",
 				"description": "",
-				"price": 20
+				"price": 25
 			},
 			{
 				"name": "Cold Coffee",
 				"description": "",
-				"price": 50
+				"price": 60
 			},
 			{
 				"name": "Bournvita",
 				"description": "",
-				"price": 50
+				"price": 60
 			},
 			{
 				"name": "Hot Chocolate",
 				"description": "",
-				"price": 75
-			}
-		]
-	},
-	{
-		"id": 2,
-		"slug": "milk-shake",
-		"prettyName": "Milk Shakes",
-		"description": "Thick and creamy milkshakes in classic flavors.",
-		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/MilkShakes.jpeg",
-		"plates": [
-			{
-				"name": "Strawberry Shake",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Mango Shake",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Chocolate Shake",
-				"description": "",
 				"price": 80
 			}
 		]
 	},
 	{
-		"id": 3,
-		"slug": "lassi",
-		"prettyName": "Lassi",
-		"description": "Traditional yogurt-based refreshing drinks.",
+		"id": 9,
+		"slug": "paratha-patch",
+		"prettyName": "Aloo Paratha",
+		"description": "Stuffed Indian flatbread served with butter.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Lassi.jpg",
+		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Paratha.jpg",
 		"plates": [
 			{
-				"name": "Butter Milk",
+				"name": "Aloo Paratha",
 				"description": "",
-				"price": 20
+				"price": 90
 			},
 			{
-				"name": "Sweet Lassi",
+				"name": "Aloo Onion Paratha",
 				"description": "",
-				"price": 30
+				"price": 100
 			},
 			{
-				"name": "Rose Lassi",
+				"name": "Aloo Cabbage Paratha",
 				"description": "",
-				"price": 40
+				"price": 100
 			},
 			{
-				"name": "Mango Lassi",
+				"name": "Aloo Mutter Paratha",
 				"description": "",
-				"price": 45
+				"price": 120
 			},
 			{
-				"name": "Butterscotch Lassi",
+				"name": "Aloo Corn Capsicum Paratha",
 				"description": "",
-				"price": 50
-			}
-		]
-	},
-	{
-		"id": 4,
-		"slug": "fries",
-		"prettyName": "Fries",
-		"description": "Crispy golden fries with various toppings and seasonings.",
-		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Fries.jpeg",
-		"plates": [
-			{
-				"name": "Salted Fries",
-				"description": "",
-				"price": 60
+				"price": 120
 			},
 			{
-				"name": "Mayo Fries",
+				"name": "Aloo Onion Paneer Paratha",
 				"description": "",
-				"price": 75
+				"price": 130
 			},
 			{
-				"name": "Peri Peri Fries",
+				"name": "Aloo Mutter Paneer Paratha",
 				"description": "",
-				"price": 80
+				"price": 130
 			},
 			{
-				"name": "Cheesey Fries",
+				"name": "Aloo Paneer Capsicum Paratha",
 				"description": "",
-				"price": 95
+				"price": 130
 			},
 			{
-				"name": "Maxican Fries",
+				"name": "Aloo Paneer Paratha",
 				"description": "",
-				"price": 110
+				"price": 130
 			},
 			{
-				"name": "Extra Dip Sauce",
+				"name": "Aloo Achari Paratha",
 				"description": "",
-				"price": 25
-			}
-		]
-	},
-	{
-		"id": 5,
-		"slug": "sandwiches",
-		"prettyName": "Sandwiches",
-		"description": "Fresh vegetable sandwiches with various spreads and layers.",
-		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Sandwiches.jpg",
-		"plates": [
-			{
-				"name": "Bread Butter",
-				"description": "",
-				"price": 30
+				"price": 140
 			},
 			{
-				"name": "Bread Jam",
+				"name": "Aloo Bikaneri Paratha",
 				"description": "",
-				"price": 30
+				"price": 140
 			},
 			{
-				"name": "Chocolate Slice",
+				"name": "Aloo Mix Veg Paratha",
 				"description": "",
-				"price": 50
+				"price": 150
 			},
 			{
-				"name": "Cheese Chatni Sandwich",
+				"name": "Aloo Extra Garlic Tadka Paratha",
 				"description": "",
-				"price": 60
+				"price": 150
 			},
 			{
-				"name": "Veg Sandwich",
+				"name": "Aloo Chilli Cheese Paratha",
 				"description": "",
-				"price": 50
+				"price": 150
 			},
 			{
-				"name": "Veg Mayo Sandwich",
+				"name": "Aloo Cheese Paratha",
 				"description": "",
-				"price": 60
+				"price": 150
 			},
 			{
-				"name": "Veg Cheese Sandwich",
+				"name": "Aloo Peri Peri Cheese Paratha",
 				"description": "",
-				"price": 65
+				"price": 170
 			},
 			{
-				"name": "Veg Mayo Cheese Sandwich",
+				"name": "Aloo Paneer Cheese Paratha",
 				"description": "",
-				"price": 75
-			}
-		]
-	},
-	{
-		"id": 6,
-		"slug": "grill-sandwiches",
-		"prettyName": "Grill Sandwiches",
-		"description": "Hot pressed and grilled sandwiches available in regular or jumbo sizes.",
-		"prettyLayout": "version",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Sandwiches.jpg",
-		"varieties": [
-			{
-				"name": "Regular",
-				"description": "2 Layers"
-			},
-			{
-				"name": "Jumbo",
-				"description": "3 Layers"
-			}
-		],
-		"plates": [
-			{
-				"name": "Veg Grill",
-				"description": "",
-				"price": 70,
-				"price2": 90
-			},
-			{
-				"name": "Veg Mayo Grill",
-				"description": "",
-				"price": 75,
-				"price2": 95
-			},
-			{
-				"name": "Veg Cheese Grill",
-				"description": "",
-				"price": 85,
-				"price2": 105
-			},
-			{
-				"name": "Veg Mayo Cheese Grill",
-				"description": "",
-				"price": 85,
-				"price2": 105
-			},
-			{
-				"name": "Veg Mayo Chilly Corn",
-				"description": "",
-				"price": 85,
-				"price2": 105
-			},
-			{
-				"name": "Vibrant Veggie Grill",
-				"description": "",
-				"price": 100,
-				"price2": 130
-			},
-			{
-				"name": "Paneer Paradise",
-				"description": "",
-				"price": 110,
-				"price2": 140
-			},
-			{
-				"name": "The Double Delight Grill",
-				"description": "",
-				"price": 110,
-				"price2": 140
-			},
-			{
-				"name": "Kwik Bytes Spice Fusion Sandwich (3 Layers only)",
-				"description": "Our signature spicy fusion sandwich",
-				"price": 170,
-				"price2": 170
+				"price": 170
 			}
 		]
 	},
 	{
 		"id": 7,
 		"slug": "maggi",
-		"prettyName": "Maggi",
+		"prettyName": "Hot Maggi",
 		"description": "Classic instant noodles with various flavorful preparations.",
 		"prettyLayout": "normal",
 		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Maggi.jpeg",
@@ -302,9 +173,14 @@
 				"price": 90
 			},
 			{
+				"name": "Peri Peri Masala Maggi",
+				"description": "",
+				"price": 100
+			},
+			{
 				"name": "Veg Cheese Double Masala Maggi",
 				"description": "",
-				"price": 105
+				"price": 115
 			},
 			{
 				"name": "Kwik Bytes Special Maggi",
@@ -322,7 +198,7 @@
 		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Thepla.jpg",
 		"plates": [
 			{
-				"name": "Methi Thepla (2 pcs)",
+				"name": "Methi Thepla (2 Pcs.)",
 				"description": "",
 				"price": 40
 			},
@@ -334,27 +210,27 @@
 			{
 				"name": "Butter Methi Thepla",
 				"description": "",
-				"price": 50
+				"price": 60
 			},
 			{
 				"name": "Sev Methi Thepla",
 				"description": "",
-				"price": 60
+				"price": 70
 			},
 			{
 				"name": "Schezwan Methi Thepla",
 				"description": "",
-				"price": 60
+				"price": 70
 			},
 			{
 				"name": "Mexican Methi Thepla",
 				"description": "",
-				"price": 70
+				"price": 80
 			},
 			{
 				"name": "Cheese Methi Thepla",
 				"description": "",
-				"price": 70
+				"price": 90
 			},
 			{
 				"name": "Extra Curd",
@@ -364,193 +240,37 @@
 		]
 	},
 	{
-		"id": 9,
-		"slug": "paratha-patch",
-		"prettyName": "The Paratha Patch",
-		"description": "Stuffed Indian flatbread served with butter.",
+		"id": 4,
+		"slug": "fries",
+		"prettyName": "Crispy Fries",
+		"description": "Crispy golden fries with various toppings and seasonings.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Paratha.jpg",
+		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Fries.jpeg",
 		"plates": [
 			{
-				"name": "Aloo Paratha",
-				"description": "",
-				"price": 90
-			},
-			{
-				"name": "Onion Aloo Paratha",
-				"description": "",
-				"price": 95
-			},
-			{
-				"name": "Corn Capsicum Aloo Paratha",
-				"description": "",
-				"price": 105
-			},
-			{
-				"name": "Mix Veg Aloo Paratha",
-				"description": "",
-				"price": 110
-			},
-			{
-				"name": "Bikaneri Aloo Paratha",
-				"description": "",
-				"price": 110
-			},
-			{
-				"name": "Paneer Capsicum Aloo Paratha",
-				"description": "",
-				"price": 110
-			},
-			{
-				"name": "Cheese Aloo Paratha",
-				"description": "",
-				"price": 130
-			},
-			{
-				"name": "Cheese Capsicum Aloo Paratha",
-				"description": "",
-				"price": 135
-			},
-			{
-				"name": "Kwik Bytes Special",
-				"description": "",
-				"price": 170
-			}
-		]
-	},
-	{
-		"id": 10,
-		"slug": "sabji-junction",
-		"prettyName": "Sabji Junction",
-		"description": "Traditional Indian curries served with paratha or bhakri.",
-		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Sabji.jpg",
-		"varieties": [
-			{
-				"name": "Sabji with Paratha/Bhakri",
-				"description": "(3 parathas / 2 bhakris)"
-			}
-		],
-		"plates": [
-			{
-				"name": "Aloo Suki Bhaji",
+				"name": "Salted Fries",
 				"description": "",
 				"price": 70
 			},
 			{
-				"name": "Lasaniya Bateka",
+				"name": "Mayo Fries",
 				"description": "",
 				"price": 80
 			},
 			{
-				"name": "Sev Tameta",
+				"name": "Peri Peri Fries",
 				"description": "",
 				"price": 80
 			},
 			{
-				"name": "Sev Dungri",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Chana Masala",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Aloo Matar",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Sing Bhajiya Sabji",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Dahi Tikhari",
-				"description": "",
-				"price": 80
-			},
-			{
-				"name": "Punjabi Cholle",
-				"description": "",
-				"price": 90
-			},
-			{
-				"name": "Rajma",
-				"description": "",
-				"price": 90
-			},
-			{
-				"name": "Paneer Sabji",
+				"name": "Cheesy Fries",
 				"description": "",
 				"price": 100
 			},
 			{
-				"name": "Kaju Gathiya",
-				"description": "",
-				"price": 110
-			},
-			{
-				"name": "Kaju Paneer",
+				"name": "Mexican Fries",
 				"description": "",
 				"price": 120
-			},
-			{
-				"name": "Paneer Bhurji",
-				"description": "",
-				"price": 130
-			},
-			{
-				"name": "Cheese Butter Masala",
-				"description": "",
-				"price": 130
-			},
-			{
-				"name": "Kwik Bytes Spl. Sabji",
-				"description": "",
-				"price": 150
-			},
-			{
-				"name": "Extra Paratha",
-				"description": "",
-				"price": 15
-			},
-			{
-				"name": "Extra Bhakri",
-				"description": "",
-				"price": 20
-			}
-		]
-	},
-	{
-		"id": 11,
-		"slug": "kwik-bytes-spl",
-		"prettyName": "Kwik Bytes Spice",
-		"description": "Signature specials from Kwik Bytes you must try.",
-		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/black.jpg",
-		"plates": [
-			{
-				"name": "Kwik Bytes Spice Fusion Sandwich",
-				"description": "Our signature spicy fusion sandwich",
-				"price": 170
-			},
-			{
-				"name": "Kwik Bytes Special Maggi",
-				"description": "Our chef's special Maggi creation",
-				"price": 120
-			},
-			{
-				"name": "Kwik Bytes Special paratha",
-				"description": "Special stuffed paratha",
-				"price": 170
-			},
-			{
-				"name": "Kwik Bytes Spl. Sabji",
-				"description": "Our special house curry",
-				"price": 150
 			}
 		]
 	}
