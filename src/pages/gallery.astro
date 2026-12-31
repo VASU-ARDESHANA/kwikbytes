@@ -3,18 +3,19 @@ import PageHero from "~/components/PageHero.astro";
 import Layout from "~/layouts/Layout.astro";
 import Section from "~/components/Section.astro";
 import Heading from "~/components/Heading.astro";
-import { Picture } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import { getCollection } from "astro:content";
 
 const gallery = await getCollection("gallery");
-const getImageSrc = (image?: string | { src?: string }) =>
-	typeof image === "string" ? image : image?.src;
+const previews = await Promise.all(gallery.map(({ data }) =>
+	getImage({ src: data.image, width: Math.min(data.image.width, 1200), format: "webp" })
+));
 ---
 
 <Layout
 	title="Gallery"
 	pageTitle="Gallery"
-	description="Explore our gallery to see the ambiance of our restaurant and the delicious dishes we offer."
+	description="Explore the Kwik Bytes menu in photos, from aloo paratha and methi thepla to hot Maggi, fries and coffee."
 >
 	<PageHero title="Gallery" text="A look at our food. Tap any photo to see it larger." />
 	<!-- Stunning Masonry Gallery -->
@@ -22,7 +23,7 @@ const getImageSrc = (image?: string | { src?: string }) =>
 		{
 			gallery.map((item, index) => (
 				<div class="break-inside-avoid relative overflow-hidden rounded-2xl shadow-sm hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-1 group bg-gray-100">
-					<a href={getImageSrc(item.data.image)} class="glightbox block w-full h-full relative">
+					<a href={previews[index].src} class="glightbox block w-full h-full relative">
 						{/* Overlay Effects */}
 						<div class="absolute inset-0 bg-brand-green/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none"></div>
 						<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none"></div>
@@ -34,10 +35,10 @@ const getImageSrc = (image?: string | { src?: string }) =>
 						</div>
 
 						{/* Image */}
-						<Picture
+						<Image
 							src={item.data.image}
 							alt={item.data.alt}
-							inferSize={true}
+							width={Math.min(item.data.image.width, 640)} format="webp"
 							class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700 block"
 							loading={index < 4 ? "eager" : "lazy"}
 							fetchpriority={index < 4 ? "high" : "auto"}
@@ -62,11 +63,13 @@ const getImageSrc = (image?: string | { src?: string }) =>
 	import "../../node_modules/glightbox/dist/css/glightbox.min.css";
 
 	document.addEventListener("astro:page-load", () => {
+		if (!document.querySelector(".glightbox")) return;
 		const lightbox = GLightbox({
 			touchNavigation: true,
 			autoplayVideos: true,
 			loop: true,
 			draggable: true,
 		});
+		document.addEventListener("astro:before-swap", () => lightbox.destroy(), { once: true });
 	});
 </script>

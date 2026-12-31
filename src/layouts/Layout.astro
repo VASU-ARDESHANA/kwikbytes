@@ -4,11 +4,11 @@ import { ClientRouter } from "astro:transitions";
 import favicon from "~/assets/favicon.png";
 import Header from "~/components/Header.astro";
 import Footer from "~/components/Footer.astro";
-import { siteLang, themeColor } from "~/data/config";
+import { siteLang, themeColor, address, phone } from "~/data/config";
 
 const { pageTitle, description } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
-const baseUrl = `${Astro.url.protocol}//${Astro.url.host}`;
+const baseUrl = Astro.site!.origin;
 
 const business = {
 	name: "Kwik Bytes Cafe & Brahmani Catering",
@@ -67,7 +67,8 @@ const business = {
 			"url": "${baseUrl}",
 			"address": {
 				"@type": "PostalAddress",
-				"streetAddress": "Subhanpura",
+				"streetAddress": ${JSON.stringify(address.street)},
+				"postalCode": "${address.zip}",
 				"addressLocality": "Vadodara",
 				"addressRegion": "GJ",
 				"addressCountry": "IN"
@@ -78,6 +79,8 @@ const business = {
 				"longitude": 73.1613985
 			},
 			"servesCuisine": "Cafe, Fast Food, Indian, Vegetarian",
+			"telephone": "${phone.href.slice(4)}",
+			"hasMenu": "${baseUrl}/menu/",
 			"priceRange": "₹₹"
 		}
 		`} />

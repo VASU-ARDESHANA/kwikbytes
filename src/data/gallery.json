@@ -2,43 +2,31 @@
 	{
 		"id": 1,
 		"title": "aloo-paratha",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Aloo-Paratha.jpg",
-		"alt": "aloo paratha"
+		"image": "../assets/images/gallery/Aloo-Paratha.jpg",
+		"alt": "Aloo Paratha"
 	},
 	{
 		"id": 2,
 		"title": "fries",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Fries.webp",
-		"alt": "fries"
-	},
-	{
-		"id": 3,
-		"title": "kaju-gathiya-shaak",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Kaju-gathiya-shaak.jpg",
-		"alt": "kaju gathiya shaak"
+		"image": "../assets/images/gallery/Fries.webp",
+		"alt": "Crispy Fries"
 	},
 	{
 		"id": 4,
 		"title": "maggie",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/Maggie.png",
-		"alt": "maggie"
-	},
-	{
-		"id": 5,
-		"title": "milkshake",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/milkshake.webp",
-		"alt": "milkshake"
+		"image": "../assets/images/gallery/Maggie.png",
+		"alt": "Hot Maggi"
 	},
 	{
 		"id": 7,
 		"title": "tea-coffee",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/tea-coffe.avif",
-		"alt": "tea coffee"
+		"image": "../assets/images/gallery/tea-coffe.avif",
+		"alt": "Tea & Coffee"
 	},
 	{
-		"id": 6,
-		"title": "sandwich",
-		"image": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/images/gallery/sandwich.avif",
-		"alt": "sandwich"
+		"id": 8,
+		"title": "methi-thepla",
+		"image": "../assets/background/Thepla.jpg",
+		"alt": "Methi Thepla"
 	}
 ]

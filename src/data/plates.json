@@ -5,7 +5,7 @@
 		"prettyName": "Tea & Coffee",
 		"description": "Hot and refreshing beverages to kickstart your day.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/tea.jpeg",
+		"background": "../assets/background/tea.jpeg",
 		"plates": [
 			{
 				"name": "Masala Tea (Half cup)",
@@ -45,7 +45,7 @@
 		"prettyName": "Aloo Paratha",
 		"description": "Stuffed Indian flatbread served with butter.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Paratha.jpg",
+		"background": "../assets/background/Paratha.jpg",
 		"plates": [
 			{
 				"name": "Aloo Paratha",
@@ -140,7 +140,7 @@
 		"prettyName": "Hot Maggi",
 		"description": "Classic instant noodles with various flavorful preparations.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Maggi.jpeg",
+		"background": "../assets/background/Maggi.jpeg",
 		"plates": [
 			{
 				"name": "Classic Maggi",
@@ -195,7 +195,7 @@
 		"prettyName": "Gujju Delight (Thepla)",
 		"description": "Traditional Gujarati flatbreads with various toppings and flavors.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Thepla.jpg",
+		"background": "../assets/background/Thepla.jpg",
 		"plates": [
 			{
 				"name": "Methi Thepla (2 Pcs.)",
@@ -245,7 +245,7 @@
 		"prettyName": "Crispy Fries",
 		"description": "Crispy golden fries with various toppings and seasonings.",
 		"prettyLayout": "normal",
-		"background": "https://raw.githubusercontent.com/VASU-ARDESHANA/kwikbytes/main/src/assets/background/Fries.jpeg",
+		"background": "../assets/background/Fries.jpeg",
 		"plates": [
 			{
 				"name": "Salted Fries",

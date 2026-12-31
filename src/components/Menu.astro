@@ -1,10 +1,10 @@
 ---
+import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import { siteLang, siteCurrency, phone, whatsapp } from "~/data/config";
 
 const plates = await getCollection("plates");
-const getImageSrc = (image?: string | { src?: string }) =>
-	typeof image === "string" ? image : image?.src;
+
 const money = new Intl.NumberFormat(siteLang, {
 	style: "currency",
 	currency: siteCurrency,
@@ -39,20 +39,19 @@ const money = new Intl.NumberFormat(siteLang, {
 	</p>
 
 	{
-		plates.map((plate) => (
+		plates.map((plate, index) => (
 			<section
 				id={plate.data.slug}
 				data-category-section
-				class="scroll-mt-40 lg:scroll-mt-52 xl:scroll-mt-40 grid gap-5 lg:grid-cols-[320px_1fr] lg:gap-10 border-b border-gray-100 py-10 first-of-type:pt-0 last:border-0"
+				class="scroll-mt-40 grid gap-5 lg:grid-cols-[320px_1fr] lg:gap-10 border-b border-gray-100 py-10 first-of-type:pt-0 last:border-0"
 			>
-				<div class="lg:sticky lg:top-52 xl:top-40 lg:self-start">
+				<div class="lg:sticky lg:top-40 lg:self-start">
 					<div class="overflow-hidden rounded-3xl bg-brand-green shadow-lg">
 						{plate.data.background && (
-							<img
-								src={getImageSrc(plate.data.background)}
+							<Image src={plate.data.background} width={960} widths={[480, 720, 960]} sizes="(min-width: 1024px) 320px, calc(100vw - 32px)" format="webp"
 								alt={plate.data.prettyName}
 								class="h-44 w-full object-cover brightness-125 lg:h-64"
-								loading="lazy"
+								loading={index === 0 ? "eager" : "lazy"}
 							/>
 						)}
 					</div>
@@ -72,11 +71,11 @@ const money = new Intl.NumberFormat(siteLang, {
 				<ul class="self-start rounded-3xl border border-gray-100 bg-white px-5 sm:px-8 py-3 shadow-sm">
 					{plate.data.plates.map((item) => (
 						<li
-							data-dish={`${item.name} ${plate.data.prettyName}`.toLowerCase()}
+							data-dish={`${item.name} ${plate.data.prettyName} ${item.description ?? ""}`.toLowerCase()}
 							class="flex items-center gap-3 border-b border-dashed border-gray-200 py-4 last:border-0"
 						>
 							{item.image && (
-								<img src={getImageSrc(item.image)} alt="" class="size-14 shrink-0 rounded-xl object-cover" loading="lazy" />
+								<Image width={112} src={item.image} alt="" class="size-14 shrink-0 rounded-xl object-cover" loading="lazy" />
 							)}
 							<div class="min-w-0">
 								<h3 class="!text-base sm:!text-lg !font-bold leading-snug text-gray-800">{item.name}</h3>
@@ -163,7 +162,7 @@ const money = new Intl.NumberFormat(siteLang, {
 
 		const search = document.querySelector<HTMLInputElement>("#menu-search");
 		search?.addEventListener("input", () => {
-			const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+			const words = search.value.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
 			let found = 0;
 			sections.forEach((section) => {
 				let shown = 0;
@@ -178,6 +177,7 @@ const money = new Intl.NumberFormat(siteLang, {
 					?.parentElement?.classList.toggle("hidden", !shown);
 				found += shown;
 			});
+			bar.hidden = found === 0;
 			document.querySelector("#menu-empty")?.classList.toggle("hidden", found > 0);
 			current = "";
 			update();
