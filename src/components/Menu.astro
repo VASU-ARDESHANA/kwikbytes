@@ -23,7 +23,7 @@ const money = new Intl.NumberFormat(siteLang, {
 					<a
 						href={`#${plate.data.slug}`}
 						data-category-link={plate.data.slug}
-						class="block whitespace-nowrap rounded-full border border-gray-200 bg-white px-4 py-2 text-sm lg:px-3 lg:text-xs font-bold text-gray-700 transition hover:border-brand-green aria-[current=true]:border-brand-green aria-[current=true]:bg-brand-green aria-[current=true]:text-white"
+						class="block whitespace-nowrap rounded-full border border-gray-200 bg-white px-4 py-2 text-sm lg:px-3 lg:text-xs font-bold text-gray-700 transition hover:border-brand-green"
 					>
 						{plate.data.prettyName}
 					</a>
@@ -35,7 +35,7 @@ const money = new Intl.NumberFormat(siteLang, {
 
 <div class="max-w-6xl mx-auto px-4 py-10">
 	<p id="menu-empty" class="hidden py-16 text-center text-lg text-gray-500" role="status">
-		No dish matches your search. Try another word.
+		No matches. Try a different dish or raise the price limit.
 	</p>
 
 	{
@@ -71,6 +71,7 @@ const money = new Intl.NumberFormat(siteLang, {
 				<ul class="self-start rounded-3xl border border-gray-100 bg-white px-5 sm:px-8 py-3 shadow-sm">
 					{plate.data.plates.map((item) => (
 						<li
+							data-price={item.price}
 							data-dish={`${item.name} ${plate.data.prettyName} ${item.description ?? ""}`.toLowerCase()}
 							class="flex items-center gap-3 border-b border-dashed border-gray-200 py-4 last:border-0"
 						>
@@ -112,11 +113,14 @@ const money = new Intl.NumberFormat(siteLang, {
 	</div>
 </div>
 
-<div class="fixed bottom-4 right-4 z-40 flex gap-2">
-	<a href={whatsapp.href} target="_blank" rel="noopener noreferrer" class="rounded-full bg-green-700 px-5 py-3 text-sm font-black text-white shadow-lg">
+<div class="sticky bottom-0 z-40 flex items-center justify-center gap-2 border-t border-gray-200 bg-white/95 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] backdrop-blur-lg">
+	<a href="#menu-search" aria-label="Back to menu search" class="grid size-11 place-items-center rounded-full bg-orange-50 text-brand-green">
+		<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5"><path d="M12 20V4m-7 7 7-7 7 7" /></svg>
+	</a>
+	<a href={whatsapp.href} target="_blank" rel="noopener noreferrer" class="rounded-full bg-green-700 px-4 py-3 text-sm font-black text-white">
 		WhatsApp
 	</a>
-	<a href={phone.href} class="rounded-full bg-brand-orange px-5 py-3 text-sm font-black text-white shadow-lg">
+	<a href={phone.href} class="rounded-full bg-brand-green px-4 py-3 text-sm font-black text-white">
 		Call to order
 	</a>
 </div>
@@ -158,16 +162,19 @@ const money = new Intl.NumberFormat(siteLang, {
 		};
 		addEventListener("scroll", update, { passive: true, signal });
 		addEventListener("resize", update, { passive: true, signal });
-		update();
-
-		const search = document.querySelector<HTMLInputElement>("#menu-search");
-		search?.addEventListener("input", () => {
+		const search = document.querySelector<HTMLInputElement>("#menu-search")!;
+		const budgets = document.querySelectorAll<HTMLButtonElement>("[data-budget]");
+		const reset = document.querySelector<HTMLButtonElement>("#menu-reset")!;
+		const count = document.querySelector<HTMLElement>("#menu-count")!;
+		let limit = 0;
+		const filterMenu = () => {
 			const words = search.value.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
 			let found = 0;
 			sections.forEach((section) => {
 				let shown = 0;
 				section.querySelectorAll<HTMLElement>("[data-dish]").forEach((dish) => {
-					const match = words.every((word) => dish.dataset.dish!.includes(word));
+					const match = (!limit || Number(dish.dataset.price) <= limit)
+						&& words.every((word) => dish.dataset.dish!.includes(word));
 					dish.classList.toggle("hidden", !match);
 					if (match) shown++;
 				});
@@ -178,9 +185,34 @@ const money = new Intl.NumberFormat(siteLang, {
 				found += shown;
 			});
 			bar.hidden = found === 0;
+			count.textContent = `${found} ${found === 1 ? "item" : "items"}`;
+			reset.hidden = !limit && !search.value;
+			budgets.forEach(button => button.setAttribute("aria-pressed", String(Number(button.dataset.budget) === limit)));
 			document.querySelector("#menu-empty")?.classList.toggle("hidden", found > 0);
 			current = "";
 			update();
-		});
+		};
+		search.addEventListener("input", filterMenu, { signal });
+		budgets.forEach(button => button.addEventListener("click", () => {
+			limit = Number(button.dataset.budget);
+			filterMenu();
+		}, { signal }));
+		reset.addEventListener("click", () => {
+			search.value = "";
+			limit = 0;
+			filterMenu();
+			search.focus();
+		}, { signal });
+		filterMenu();
 	});
 </script>
+
+<style is:global>
+	[data-category-link][aria-current="true"] {
+		background: var(--color-brand-green);
+		border-color: var(--color-brand-green);
+		color: white;
+	}
+	#menu-search { scroll-margin-top: 7rem; }
+	[data-dish] { scroll-margin-block: 10rem 5rem; }
+</style>
